@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mon Resto – Cuisine généreuse & conviviale</title>
+<meta name="description" content="Mon Resto : une cuisine généreuse, des plats savoureux et un accueil chaleureux. Découvrez notre menu et réservez votre table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#app">Aller au contenu</a>
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#/" id="logo" aria-label="Accueil"></a>
+  <nav id="nav" aria-label="Navigation principale"><ul>
+   <li><a href="#/">Accueil</a></li><li><a href="#/menu">Menu</a></li><li><a href="#/a-propos">À propos</a></li><li><a href="#/reservation">Réserver</a></li><li><a href="#/livraison">Livraison</a></li><li><a href="#/faq">FAQ</a></li><li><a href="#/contact">Contact</a></li>
+  </ul></nav>
+  <div class="tools">
+   <a class="iconbtn" href="#/panier" aria-label="Voir le panier"><svg class="ic" viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 3H2"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg><span class="badge" id="count" aria-live="polite">0</span></a>
+   <button class="iconbtn" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><svg class="ic" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+ </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer><div class="wrap" id="foot"></div></footer>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://unpkg.com/lucide@latest" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
+
+
+<!-- <section><div class="wrap"><div class="head rv"><div><h2>Nos catégories</h2><p>Choisis ton camp : il y en a pour toutes les envies.</p></div></div>
+<div class="grid cats">${CATS.map((c) => `<a class="card cat rv" href="#/menu/${c.id}">${art(c.art)}<span>${c.label}</span></a>`).join("")}</div></div></section>
+ -->

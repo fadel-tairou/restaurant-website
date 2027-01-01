@@ -1,0 +1,5 @@
+Mets tes photos ici (.jpg ou .webp, moins de 200 Ko chacune).
+
+Exemples :
+- images/hero.jpg  -> dans app.js, CONFIG : heroImg:'images/hero.jpg'
+- images/classic.jpg -> dans app.js, liste P, produit 'classic' : ajoute img:'images/classic.jpg'
